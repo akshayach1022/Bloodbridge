@@ -1,1 +1,3 @@
-# Bloodbridge
+# BloodBridge
+
+Starter project scaffold.
